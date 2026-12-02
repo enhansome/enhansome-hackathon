@@ -847,7 +847,7 @@
                 "open_issues": 0,
                 "owner": "microsoft",
                 "repo": "AcademicContent",
-                "stars": 2823,
+                "stars": 2824,
                 "topics": [
                   "azure",
                   "classroom",
@@ -1047,7 +1047,7 @@
                 "open_issues": 7,
                 "owner": "hackclub",
                 "repo": "hackathons",
-                "stars": 167,
+                "stars": 168,
                 "topics": [
                   "hackathons",
                   "hackclub",
@@ -1069,7 +1069,7 @@
                 "id": 1282457520,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T21:38:45Z",
+                "last_commit": "2026-12-01T04:34:03Z",
                 "open_issues": 5,
                 "owner": "Hack-HQ",
                 "repo": "hackhq",
@@ -1243,7 +1243,7 @@
                 "open_issues": 1,
                 "owner": "matiassingers",
                 "repo": "awesome-readme",
-                "stars": 21789,
+                "stars": 21796,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1456,7 +1456,7 @@
             "open_issues": 11,
             "owner": "hackdaymanifesto",
             "repo": "site",
-            "stars": 432,
+            "stars": 433,
             "topics": []
           },
           "first_seen": "2026-08-28T22:40:25.427Z"
@@ -1592,7 +1592,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:12:13.142Z",
+    "last_updated": "2026-12-02T11:18:48.683Z",
     "original_repository_info": {
       "archived": false,
       "description": "Platforms, tools, and guides for critical organizers 🌆",
@@ -1601,7 +1601,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-08T20:49:49Z",
-      "open_issues": 10,
+      "open_issues": 9,
       "owner": "dribdat",
       "repo": "awesome-hackathon",
       "stars": 318,
